@@ -2,5 +2,5 @@
 - [we:kids 노션](https://trite-ice-00b.notion.site/we-kids-1275bfe2c24f801e88c0efe0f0fb1071?pvs=4)
 
 ## 🤼 협업
-- [그라운드룰]
+- [그라운드룰](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0-%EB%B0%8F-%ED%8C%80%EB%AC%B8%ED%99%94)
 - [깃 컨벤션]
