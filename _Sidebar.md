@@ -1,3 +1,6 @@
-### We:kids
-- [1주차 회고](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
-### 그라운드룰
+## ✨ Team. We:kids
+- [we:kids 노션](https://trite-ice-00b.notion.site/we-kids-1275bfe2c24f801e88c0efe0f0fb1071?pvs=4)
+
+## 🤼 협업
+- [그라운드룰]
+- [깃 컨벤션]
