@@ -1,6 +1,6 @@
 ## ✨ We:kids
 - [we:kids 노션](https://trite-ice-00b.notion.site/we-kids-1275bfe2c24f801e88c0efe0f0fb1071?pvs=4)
-- [디자인)(https://www.figma.com/design/OM2OS94tdFHdJ5PnWnxKeZ/%EC%9C%84%ED%80%B4%EC%A6%88?node-id=0-1&node-type=canvas&t=JFJ4xkIHnDeypL2T-0)
+- [디자인](https://www.figma.com/design/OM2OS94tdFHdJ5PnWnxKeZ/%EC%9C%84%ED%80%B4%EC%A6%88?node-id=0-1&node-type=canvas&t=JFJ4xkIHnDeypL2T-0)
 ## 🤼 협업
 - [그라운드룰](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0-%EB%B0%8F-%ED%8C%80%EB%AC%B8%ED%99%94)
 - [깃 컨벤션](http://github.com/boostcampwm-2024/and02_weQuiz/wiki/%EA%B9%83-%EC%BB%A8%EB%B2%A4%EC%85%98/_edit)
