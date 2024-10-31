@@ -19,6 +19,7 @@
 <summary>1주차 데일리스크럼</summary>
 
   - [10/29일 데일리스크럼](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/10-29-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+  - [10/30일 데일리스크럼](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/10-30-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) 
 
 
 </details>
