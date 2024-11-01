@@ -33,7 +33,7 @@
 
 #### [회고록]
 <details>
-<summary> 회고록 </summary>
+<summary> 그룹 회고 </summary>
 
-  - [1주차 회고록](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/10-29-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+  - [1주차 그룹 회고](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/10-29-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 </details>
