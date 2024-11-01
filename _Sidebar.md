@@ -6,6 +6,16 @@
 - [그라운드룰](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0-%EB%B0%8F-%ED%8C%80%EB%AC%B8%ED%99%94)
 - [깃 컨벤션](http://github.com/boostcampwm-2024/and02_weQuiz/wiki/%EA%B9%83-%EC%BB%A8%EB%B2%A4%EC%85%98/_edit)
 ## 📄 문서화
+
+#### [데일리스크럼]
+<details>
+<summary>1주차 데일리스크럼</summary>
+
+  - [10/29일 데일리스크럼](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/10-29-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+  - [10/30일 데일리스크럼](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/10-30-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+  - [10/31일 데일리스크럼](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/10-31-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+</details>
+
 #### [회의록]
 <details>
 <summary>1주차 회의록</summary>
@@ -19,11 +29,11 @@
 
 </details>
 
-#### [데일리스크럼]
-<details>
-<summary>1주차 데일리스크럼</summary>
 
-  - [10/29일 데일리스크럼](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/10-29-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-  - [10/30일 데일리스크럼](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/10-30-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-  - [10/31일 데일리스크럼](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/10-31-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+
+#### [회고록]
+<details>
+<summary> 회고록 </summary>
+
+  - [1주차 회고록](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/10-29-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 </details>
