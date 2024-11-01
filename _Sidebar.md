@@ -24,16 +24,11 @@
   - [10/29일 회의](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/10%EC%9B%94-29%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [10/30일 회의](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/10%EC%9B%94-30%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [10/31일 회의](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/10%EC%9B%94-31%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-
-  
-
 </details>
-
-
 
 #### [회고록]
 <details>
 <summary> 그룹 회고 </summary>
 
-  - [1주차 그룹 회고](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/10-29-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+  - [1주차 그룹 회고](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
 </details>
