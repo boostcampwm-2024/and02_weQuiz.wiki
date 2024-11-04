@@ -11,7 +11,7 @@
 |chore|외부 라이브러리 임포트 등 빌드 업무 수정|
 
 #### 커밋 양식
-`feat: commit message`
+`feat: commit message(#이슈번호)`
 
 ### Git Flow
 - main(release)
