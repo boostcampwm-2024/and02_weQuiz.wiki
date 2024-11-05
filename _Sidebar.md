@@ -19,6 +19,9 @@
 <summary>2주차 데일리스크럼</summary>
 
   - [11/04일 데일리스크럼](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/11-04%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+  - [11/05일 데일리스크럼](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/11-05-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
+
+
 
 </details>
 
@@ -31,7 +34,6 @@
   - [10/30일 회의](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/10%EC%9B%94-30%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [10/31일 회의](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/10%EC%9B%94-31%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [11/2일 회의](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/11%EC%9B%94-2%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-  - [11/4일 회의](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/11%EC%9B%94-2%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   
 
 </details>
@@ -39,7 +41,6 @@
 <details>
 <summary>2주차 회의록</summary>
 
-  - [10/28일 회의](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/10%EC%9B%94-28%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 </details>
 
 #### [회고록]
