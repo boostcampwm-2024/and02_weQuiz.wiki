@@ -7,7 +7,7 @@
 - [깃 컨벤션](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/Git-Convention)
 ## ✨ 기술적 도전
 <details>
-<summary>gradle plugin</summary>
+<summary>[유리] gradle plugin</summary>
 
 - [gradle plugin 적용기(1)](https://915dbfl.github.io/android/gradle-plugin(1)/)
 - [gradle plugin 적용기(2)](https://915dbfl.github.io/android/gradle-plugin(2)/)
