@@ -6,8 +6,9 @@
 - [그라운드룰](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0-%EB%B0%8F-%ED%8C%80%EB%AC%B8%ED%99%94)
 - [깃 컨벤션](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/Git-Convention)
 ## ✨ 기술적 도전
+###[유리]
 <details>
-<summary>[유리] gradle plugin</summary>
+<summary>gradle plugin</summary>
 
 - [gradle plugin 적용기(1)](https://915dbfl.github.io/android/gradle-plugin(1)/)
 - [gradle plugin 적용기(2)](https://915dbfl.github.io/android/gradle-plugin(2)/)
