@@ -60,4 +60,7 @@
 <summary> 그룹 회고 </summary>
 
   - [1주차 그룹 회고](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
+  - [2주차 그룹 회고](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
+
+
 </details>
