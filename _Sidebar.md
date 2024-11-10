@@ -13,6 +13,8 @@
 - [gradle plugin 적용기(2)](https://915dbfl.github.io/android/gradle-plugin(2)/)
 </details>
 
+- [[유리] layered vs clean architecture](https://915dbfl.github.io/android/layered-architecture/#-%ED%81%B4%EB%A6%B0-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98%EC%99%80%EC%9D%98-%EC%B0%A8%EC%9D%B4%EB%8A%94-%EB%AC%B4%EC%97%87%EC%9D%BC%EA%B9%8C)
+
 ## 📄 문서화
 
 #### [데일리스크럼]
