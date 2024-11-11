@@ -2,6 +2,7 @@
 - [we:kids 노션](https://trite-ice-00b.notion.site/we-kids-1275bfe2c24f801e88c0efe0f0fb1071?pvs=4)
 - [서비스 소개](https://www.notion.so/1275bfe2c24f81999488c72aeeee9c75?pvs=4)
 - [디자인](https://www.figma.com/design/OM2OS94tdFHdJ5PnWnxKeZ/%EC%9C%84%ED%80%B4%EC%A6%88?node-id=0-1&node-type=canvas&t=JFJ4xkIHnDeypL2T-0)
+- [상세 스키마](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/%F0%9F%AB%A7-%EC%83%81%EC%84%B8-%EC%8A%A4%ED%82%A4%EB%A7%88)
 ## 🤼 협업
 - [그라운드룰](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0-%EB%B0%8F-%ED%8C%80%EB%AC%B8%ED%99%94)
 - [깃 컨벤션](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/Git-Convention)
