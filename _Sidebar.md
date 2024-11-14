@@ -66,8 +66,6 @@
 </details>
 
 <details>
-
-<details>
 <summary>3주차 회의록</summary>
 
   - [11/11일 회의록](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/11%EC%9B%94-11%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
