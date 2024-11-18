@@ -73,6 +73,13 @@
 
 </details>
 
+<details>
+<summary>4주차 회의록</summary>
+
+  - [2차 MVP 정하기 및 백로그 작성](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/11--18%EC%9D%BC-%ED%9A%8C%EC%9D%98-%E2%80%90-2%EC%B0%A8-MVP-%EC%A0%95%ED%95%98%EA%B8%B0-%EB%B0%8F-%EB%B0%B1%EB%A1%9C%EA%B7%B8-%EC%9E%91%EC%84%B1)
+
+</details>
+
 #### [회고록]
 <details>
 <summary> 그룹 회고 </summary>
