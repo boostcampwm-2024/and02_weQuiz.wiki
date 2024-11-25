@@ -91,8 +91,9 @@
 <details>
 <summary>4주차 회의록</summary>
 
-  - [2차 MVP 정하기 및 백로그 작성](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/11--18%EC%9D%BC-%ED%9A%8C%EC%9D%98-%E2%80%90-2%EC%B0%A8-MVP-%EC%A0%95%ED%95%98%EA%B8%B0-%EB%B0%8F-%EB%B0%B1%EB%A1%9C%EA%B7%B8-%EC%9E%91%EC%84%B1)
-
+- [2차 MVP 정하기 및 백로그 작성](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/11--18%EC%9D%BC-%ED%9A%8C%EC%9D%98-%E2%80%90-2%EC%B0%A8-MVP-%EC%A0%95%ED%95%98%EA%B8%B0-%EB%B0%8F-%EB%B0%B1%EB%A1%9C%EA%B7%B8-%EC%9E%91%EC%84%B1)
+- [3차 MVP 계획 및 디자인](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/3%EC%B0%A8-MVP-%EA%B3%84%ED%9A%8D-%EB%B0%8F-%EB%94%94%EC%9E%90%EC%9D%B8)
+- [5주차 스프린트 계획, DB 수정](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EC%9E%91%EC%84%B1,-DB-%EC%88%98%EC%A0%95)
 </details>
 
 #### [회고록]
