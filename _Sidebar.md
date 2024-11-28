@@ -69,6 +69,7 @@
 - [11/25일 데일리스크럼](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/11%EC%9B%94-25%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [11/26일 데일리스크럼](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/11%EC%9B%94-26%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [11/27일 데일리스크럼](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/11%EC%9B%94-28%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [11/27일 데일리스크럼](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/11%EC%9B%94-28%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 </details>
 
 #### [회의록]
