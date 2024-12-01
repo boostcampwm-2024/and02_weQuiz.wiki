@@ -32,8 +32,8 @@
 <details>
 <summary>1주차 회의록</summary>
 
-  - [기술적 도전 및 그라운드 룰](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/10%EC%9B%94-28%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-  - [10/29일 회의](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/10%EC%9B%94-29%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+  - [기술적 도전, 그라운드 룰](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/10%EC%9B%94-28%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+  - [개발 환경, 1차 MVP](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/10%EC%9B%94-29%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [10/30일 회의](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/10%EC%9B%94-30%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [10/31일 회의](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/10%EC%9B%94-31%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
   - [11/2일 회의](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/11%EC%9B%94-2%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
