@@ -26,7 +26,47 @@
 
 ## 📄 문서화
 
-#### [데일리스크럼]
+<details>
+<summary>[회의록]</summary>
+
+<details>
+<summary>1주차 회의록</summary>
+
+  - [10/28일 회의](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/10%EC%9B%94-28%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+  - [10/29일 회의](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/10%EC%9B%94-29%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+  - [10/30일 회의](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/10%EC%9B%94-30%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+  - [10/31일 회의](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/10%EC%9B%94-31%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+  - [11/2일 회의](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/11%EC%9B%94-2%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+  
+</details>
+
+<details>
+<summary>3주차 회의록</summary>
+
+  - [11/11일 회의록](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/11%EC%9B%94-11%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+
+</details>
+
+<details>
+<summary>4주차 회의록</summary>
+
+- [2차 MVP 정하기 및 백로그 작성](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/11--18%EC%9D%BC-%ED%9A%8C%EC%9D%98-%E2%80%90-2%EC%B0%A8-MVP-%EC%A0%95%ED%95%98%EA%B8%B0-%EB%B0%8F-%EB%B0%B1%EB%A1%9C%EA%B7%B8-%EC%9E%91%EC%84%B1)
+- [3차 MVP 계획 및 디자인](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/3%EC%B0%A8-MVP-%EA%B3%84%ED%9A%8D-%EB%B0%8F-%EB%94%94%EC%9E%90%EC%9D%B8)
+- [5주차 스프린트 계획, DB 수정](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EC%9E%91%EC%84%B1,-DB-%EC%88%98%EC%A0%95)
+</details>
+
+<details>
+<summary>5주차 회의록</summary>
+
+- [최종 발표 및 추후 계획](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/%EC%B5%9C%EC%A2%85-%EB%B0%9C%ED%91%9C-%EB%B0%8F-%EC%B6%94%ED%9B%84-%EA%B3%84%ED%9A%8D)
+</details>
+
+</details>
+
+<details>
+
+<summary>[데일리스크럼]</summary>
+
 <details>
 <summary>1주차 데일리스크럼</summary>
 
@@ -74,42 +114,10 @@
 - [11/28일 데일리스크럼](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/11%EC%9B%94-28%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 </details>
 
-#### [회의록]
-<details>
-<summary>1주차 회의록</summary>
-
-  - [10/28일 회의](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/10%EC%9B%94-28%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-  - [10/29일 회의](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/10%EC%9B%94-29%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-  - [10/30일 회의](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/10%EC%9B%94-30%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-  - [10/31일 회의](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/10%EC%9B%94-31%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-  - [11/2일 회의](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/11%EC%9B%94-2%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-  
 </details>
 
 <details>
-<summary>3주차 회의록</summary>
-
-  - [11/11일 회의록](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/11%EC%9B%94-11%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-
-</details>
-
-<details>
-<summary>4주차 회의록</summary>
-
-- [2차 MVP 정하기 및 백로그 작성](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/11--18%EC%9D%BC-%ED%9A%8C%EC%9D%98-%E2%80%90-2%EC%B0%A8-MVP-%EC%A0%95%ED%95%98%EA%B8%B0-%EB%B0%8F-%EB%B0%B1%EB%A1%9C%EA%B7%B8-%EC%9E%91%EC%84%B1)
-- [3차 MVP 계획 및 디자인](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/3%EC%B0%A8-MVP-%EA%B3%84%ED%9A%8D-%EB%B0%8F-%EB%94%94%EC%9E%90%EC%9D%B8)
-- [5주차 스프린트 계획, DB 수정](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EC%9E%91%EC%84%B1,-DB-%EC%88%98%EC%A0%95)
-</details>
-
-<details>
-<summary>5주차 회의록</summary>
-
-- [최종 발표 및 추후 계획](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/%EC%B5%9C%EC%A2%85-%EB%B0%9C%ED%91%9C-%EB%B0%8F-%EC%B6%94%ED%9B%84-%EA%B3%84%ED%9A%8D)
-</details>
-
-#### [회고록]
-<details>
-<summary> 그룹 회고 </summary>
+<summary> [그룹 회고] </summary>
 
   - [1주차 그룹 회고](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
   - [2주차 그룹 회고](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B7%B8%EB%A3%B9-%ED%9A%8C%EA%B3%A0)
