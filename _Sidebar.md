@@ -26,7 +26,7 @@
 
 ## 📄 문서화
 
-<details>
+&nbsp;&nbsp;<details>
 <summary>[회의록]</summary>
 
 <details>
