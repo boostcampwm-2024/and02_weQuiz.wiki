@@ -29,7 +29,7 @@
 <details>
 <summary>[회의록]</summary>
 
-&nbsp;&nbsp; <details>
+<details>
 <summary>1주차 회의록</summary>
 
   - [기술적 도전, 그라운드 룰](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-%EB%8F%84%EC%A0%84-%EB%B0%8F-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
