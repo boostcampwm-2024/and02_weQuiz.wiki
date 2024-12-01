@@ -24,7 +24,7 @@
 
 ## 💥 트러블 슈팅 모음
 <details>
-<summary>[훈] basicTextField가 키보드에 가려지는 상황 해결</summary>
+<summary>[훈] basicTextField 키보드에 가려지는 상황 해결</summary>
 
 - [basicTextField가 width에 따라 키보드에 가려지는 상황 해결](https://trite-ice-00b.notion.site/basicTextField-width-d42de55f70d8440cbae4492b0cd2584f?pvs=4)
 
