@@ -99,6 +99,12 @@
 - [5주차 스프린트 계획, DB 수정](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EC%9E%91%EC%84%B1,-DB-%EC%88%98%EC%A0%95)
 </details>
 
+<details>
+<summary>5주차 회의록</summary>
+
+- [최종 발표 및 추후 계획](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/%EC%B5%9C%EC%A2%85-%EB%B0%9C%ED%91%9C-%EB%B0%8F-%EC%B6%94%ED%9B%84-%EA%B3%84%ED%9A%8D)
+</details>
+
 #### [회고록]
 <details>
 <summary> 그룹 회고 </summary>
