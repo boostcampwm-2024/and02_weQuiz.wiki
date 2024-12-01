@@ -43,7 +43,7 @@
 <details>
 <summary>3주차 회의록</summary>
 
-  - [2차 MVP 기능 회의](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/2%EC%B0%A8-MVP-%EA%B8%B0%EB%8A%A5-%EA%B3%B5%EC%9C%A0)
+  - [2차 MVP 기능 회의](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/2%EC%B0%A8-MVP-%EA%B8%B0%EB%8A%A5-%ED%9A%8C%EC%9D%98)
 
 </details>
 
