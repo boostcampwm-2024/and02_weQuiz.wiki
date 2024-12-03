@@ -13,10 +13,16 @@
 - [layered vs clean architecture](https://915dbfl.github.io/android/layered-architecture/)
 - [문제 유형 확장 가능한 구조 설계](https://trite-ice-00b.notion.site/f86d5a85bb6c42ed9d06d2c7a76b07d1?pvs=4)
 - [module dependency 리팩토링](https://trite-ice-00b.notion.site/module-dependency-59a1245ae676441c98ff7ceee8afaa85?pvs=4)
+- [compose navigation 적용하기](https://trite-ice-00b.notion.site/Compose-navigation-cca9b5763d77445a9288a03831b26352?pvs=74)
+- [Ktlint github action 적용하기](https://jay20033.tistory.com/31)
+- [LazyColumn에 대한 추가적인 고찰](https://trite-ice-00b.notion.site/LazyColumn-13b5bfe2c24f805aa9bddb74b6909873)
+- [이미지 최적화](https://trite-ice-00b.notion.site/2f1de70729874dc1a57b903a72ff3ff1)
+- [Coil vs Glide](https://trite-ice-00b.notion.site/Coil-vs-Glide-78bf979d90eb48449188176830202ad7)
+- [AI 문제 자동 생성](https://trite-ice-00b.notion.site/AI-b952b973c50848438341e8c5c379c228)
 
 ## 💥 트러블 슈팅 모음
 - [basicTextField가 width에 따라 키보드에 가려지는 상황 해결](https://trite-ice-00b.notion.site/basicTextField-width-d42de55f70d8440cbae4492b0cd2584f?pvs=4)
-
+- [BackPress 관리](https://trite-ice-00b.notion.site/BackPress-e7db91dd936e427baa43205248789584?pvs=74)
 ## 📄 문서화
 
 <details>
