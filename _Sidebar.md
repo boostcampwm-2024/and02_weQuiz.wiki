@@ -24,7 +24,7 @@
 - [basicTextField가 width에 따라 키보드에 가려지는 상황 해결](https://trite-ice-00b.notion.site/basicTextField-width-d42de55f70d8440cbae4492b0cd2584f?pvs=4)
 - [BackPress 관리](https://trite-ice-00b.notion.site/BackPress-e7db91dd936e427baa43205248789584?pvs=74)
 - [FireStore의 숫자 데이터 처리](https://trite-ice-00b.notion.site/FireStore-14f5bfe2c24f80a1ae40df7b38b27d27)
-
+- [이미지 위에 아이콘 및 텍스트](https://trite-ice-00b.notion.site/ab8fb72ce0214f88b2da6afc45921127)
 
 ## 📄 문서화
 
