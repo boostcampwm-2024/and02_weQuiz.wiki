@@ -8,40 +8,14 @@
 - [그라운드룰](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0-%EB%B0%8F-%ED%8C%80%EB%AC%B8%ED%99%94)
 - [깃 컨벤션](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/Git-Convention)
 ## 📝 학습 내용 정리
-<details>
-<summary>[유리] gradle plugin</summary>
-
 - [gradle plugin 적용기(1)](https://915dbfl.github.io/android/gradle-plugin(1)/)
 - [gradle plugin 적용기(2)](https://915dbfl.github.io/android/gradle-plugin(2)/)
-</details>
-
-<details>
-<summary>[유리] layered vs clean architecture</summary>
-
 - [layered vs clean architecture](https://915dbfl.github.io/android/layered-architecture/)
-
-</details>
-
-<details>
-<summary> [훈 & 유리] 문제 유형 확장 가능한 구조 설계</summary>
-
 - [문제 유형 확장 가능한 구조 설계](https://trite-ice-00b.notion.site/f86d5a85bb6c42ed9d06d2c7a76b07d1?pvs=4)
-
-</details>
-
-<details>
-<summary> [유리] module dependency 리팩토링</summary>
-
 - [module dependency 리팩토링](https://trite-ice-00b.notion.site/module-dependency-59a1245ae676441c98ff7ceee8afaa85?pvs=4)
-</details>
 
 ## 💥 트러블 슈팅 모음
-<details>
-<summary>[훈] basicTextField 키보드에 가려지는 상황 해결</summary>
-
 - [basicTextField가 width에 따라 키보드에 가려지는 상황 해결](https://trite-ice-00b.notion.site/basicTextField-width-d42de55f70d8440cbae4492b0cd2584f?pvs=4)
-
-</details>
 
 ## 📄 문서화
 
