@@ -19,7 +19,7 @@
 - [이미지 최적화](https://trite-ice-00b.notion.site/2f1de70729874dc1a57b903a72ff3ff1)
 - [Coil vs Glide](https://trite-ice-00b.notion.site/Coil-vs-Glide-78bf979d90eb48449188176830202ad7)
 - [AI 문제 자동 생성](https://trite-ice-00b.notion.site/AI-b952b973c50848438341e8c5c379c228)
-
+- [실시간 퀴즈 구현](https://trite-ice-00b.notion.site/093b6fa9394345a5961473d41ea9b81e?pvs=4)
 ## 💥 트러블 슈팅 모음
 - [basicTextField가 width에 따라 키보드에 가려지는 상황 해결](https://trite-ice-00b.notion.site/basicTextField-width-d42de55f70d8440cbae4492b0cd2584f?pvs=4)
 - [BackPress 관리](https://trite-ice-00b.notion.site/BackPress-e7db91dd936e427baa43205248789584?pvs=74)
