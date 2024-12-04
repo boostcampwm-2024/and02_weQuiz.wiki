@@ -11,7 +11,7 @@
 - [반복되는 build logic 어떻게 처리할 수 있을까?](https://915dbfl.github.io/android/gradle-plugin(1)/)
 - [Binary Plugin / Precompiled script plugin를 적용해보기!](https://915dbfl.github.io/android/gradle-plugin(2)/)
 - [layered vs clean architecture](https://915dbfl.github.io/android/layered-architecture/)
-- [확장 가능한 구조 설계](https://trite-ice-00b.notion.site/f86d5a85bb6c42ed9d06d2c7a76b07d1?pvs=4)
+- [문제 유형 확장 가능한 구조 설계](https://trite-ice-00b.notion.site/f86d5a85bb6c42ed9d06d2c7a76b07d1?pvs=4)
 - [module dependency 리팩토링](https://trite-ice-00b.notion.site/module-dependency-59a1245ae676441c98ff7ceee8afaa85?pvs=4)
 - [compose navigation 적용하기](https://trite-ice-00b.notion.site/Compose-navigation-cca9b5763d77445a9288a03831b26352?pvs=74)
 - [Ktlint github action 적용하기](https://jay20033.tistory.com/31)
