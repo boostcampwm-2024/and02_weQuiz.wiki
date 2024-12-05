@@ -52,16 +52,13 @@
 
 <summary>[데일리스크럼]</summary>
 
-<details>
-<summary>1주차 데일리스크럼</summary>
+### 1주차 데일리스크럼
 
   - [10/29일 데일리스크럼](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/10%EC%9B%94-29%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
   - [10/30일 데일리스크럼](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/10%EC%9B%94-30%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
   - [10/31일 데일리스크럼](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/10%EC%9B%94-31%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-</details>
 
-<details>
-<summary>2주차 데일리스크럼</summary>
+### 2주차 데일리스크럼</summary>
 
   - [11/04일 데일리스크럼](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/11%EC%9B%94-04%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
   - [11/05일 데일리스크럼](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/11%EC%9B%94-05%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
@@ -69,43 +66,31 @@
   - [11/07일 데일리스크럼](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/11%EC%9B%94-07%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
   - [11/09일 데일리스크럼](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/11%EC%9B%94-09%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
-</details>
-
-<details>
-<summary>3주차 데일리스크럼</summary>
-
+### 3주차 데일리스크럼
   - [11/11일 데일리스크럼](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/11%EC%9B%94-11%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
   - [11/12일 데일리스크럼](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/11%EC%9B%94-12%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
   - [11/13일 데일리스크럼](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/11%EC%9B%94-13%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
   - [11/14일 데일리스크럼](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/11%EC%9B%94-14%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
-</details>
-
-<details>
-<summary>4주차 데일리스크럼</summary>
+### 4주차 데일리스크럼
 
 - [11/18일 데일리스크럼](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/11%EC%9B%94-18%EC%9D%BC-%EC%98%A4%ED%9B%84-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [11/19일 데일리스크럼](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/11%EC%9B%94-19%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [11/20일 데일리스크럼](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/11%EC%9B%94-20%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [11/21일 데일리스크럼](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/11%EC%9B%94-21%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-</details>
 
-<details>
-<summary>5주차 데일리스크럼</summary>
+### 5주차 데일리스크럼
 
 - [11/25일 데일리스크럼](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/11%EC%9B%94-25%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [11/26일 데일리스크럼](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/11%EC%9B%94-26%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [11/27일 데일리스크럼](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/11%EC%9B%94-27%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [11/28일 데일리스크럼](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/11%EC%9B%94-28%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-</details>
 
-<details>
-<summary>6주차 데일리스크럼</summary>
+### 6주차 데일리스크럼
 
 - [12/02일 데일리스크럼](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/12%EC%9B%94-02%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [12/03일 데일리스크럼](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/12%EC%9B%94-03%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [12/04일 데일리스크럼](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/12%EC%9B%94-04%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-</details>
 
 </details>
 
