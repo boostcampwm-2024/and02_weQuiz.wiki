@@ -36,38 +36,16 @@
 <details>
 <summary>[회의록]</summary>
 
-<details>
-<summary>1주차 회의록</summary>
-
   - [기술적 도전, 그라운드 룰](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-%EB%8F%84%EC%A0%84-%EB%B0%8F-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
   - [개발 환경, 1차 MVP](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD,-1%EC%B0%A8-MVP)
   - [백로그, 데이터 스키마 작성](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/%EB%B0%B1%EB%A1%9C%EA%B7%B8,-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%8A%A4%ED%82%A4%EB%A7%88-%EC%9E%91%EC%84%B1)
   - [백로그 구체화, 프로젝트 구조 설계](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/%EB%B0%B1%EB%A1%9C%EA%B7%B8-%EA%B5%AC%EC%B2%B4%ED%99%94,-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0-%EC%84%A4%EA%B3%84)
   - [1차 스프린트](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/1%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
-  
-</details>
-
-<details>
-<summary>3주차 회의록</summary>
-
   - [2차 MVP 기능 회의](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/2%EC%B0%A8-MVP-%EA%B8%B0%EB%8A%A5-%ED%9A%8C%EC%9D%98)
-
-</details>
-
-<details>
-<summary>4주차 회의록</summary>
-
-- [2차 MVP 정하기 및 백로그 작성](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/2%EC%B0%A8-MVP-%EC%A0%95%ED%95%98%EA%B8%B0-%EB%B0%8F-%EB%B0%B1%EB%A1%9C%EA%B7%B8-%EC%9E%91%EC%84%B1)
-- [3차 MVP 계획 및 디자인](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/3%EC%B0%A8-MVP-%EA%B3%84%ED%9A%8D-%EB%B0%8F-%EB%94%94%EC%9E%90%EC%9D%B8)
-- [5주차 스프린트 계획, DB 수정](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EC%9E%91%EC%84%B1,-DB-%EC%88%98%EC%A0%95)
-</details>
-
-<details>
-<summary>5주차 회의록</summary>
-
-- [최종 발표 및 추후 계획](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/%EC%B5%9C%EC%A2%85-%EB%B0%9C%ED%91%9C-%EB%B0%8F-%EC%B6%94%ED%9B%84-%EA%B3%84%ED%9A%8D)
-</details>
-
+  - [2차 MVP 정하기 및 백로그 작성](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/2%EC%B0%A8-MVP-%EC%A0%95%ED%95%98%EA%B8%B0-%EB%B0%8F-%EB%B0%B1%EB%A1%9C%EA%B7%B8-%EC%9E%91%EC%84%B1)
+  - [3차 MVP 계획 및 디자인](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/3%EC%B0%A8-MVP-%EA%B3%84%ED%9A%8D-%EB%B0%8F-%EB%94%94%EC%9E%90%EC%9D%B8)
+  - [5주차 스프린트 계획, DB 수정](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EC%9E%91%EC%84%B1,-DB-%EC%88%98%EC%A0%95)
+  - [최종 발표 및 추후 계획](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/%EC%B5%9C%EC%A2%85-%EB%B0%9C%ED%91%9C-%EB%B0%8F-%EC%B6%94%ED%9B%84-%EA%B3%84%ED%9A%8D)
 </details>
 
 <details>
