@@ -31,6 +31,11 @@
 - [FireStore의 숫자 데이터 처리](https://trite-ice-00b.notion.site/FireStore-14f5bfe2c24f80a1ae40df7b38b27d27)
 - [이미지 위에 아이콘 및 텍스트가 보이지 않는 현상](https://trite-ice-00b.notion.site/ab8fb72ce0214f88b2da6afc45921127)
 
+
+## 🔨 리팩토링
+ - [리팩토링 작업 모음](https://trite-ice-00b.notion.site/efb4509a762942e3901a803d35414c85?pvs=4)
+
+
 ## 📄 문서화
 
 <details>
