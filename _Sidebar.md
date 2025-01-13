@@ -34,7 +34,8 @@
 
 ## 🔨 리팩토링
  - [리팩토링 작업 모음](https://trite-ice-00b.notion.site/efb4509a762942e3901a803d35414c85?pvs=4)
- - [Preview는 어디까지?](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/Preview%EB%8A%94-%EC%96%B4%EB%94%94%EA%B9%8C%EC%A7%80%3F)
+- [state를 어디로 hoisting 해야 할까?](https://915dbfl.github.io/compose/state-hoisting/)
+- [preview 최대한으로 활용하기](https://trite-ice-00b.notion.site/Preview-ddaab3ac645c4a24902a593b0617718a?pvs=4)
 
 
 ## 📄 문서화
@@ -114,4 +115,5 @@
 <summary>[리팩토링 회의]</summary>
 
   - [상태 호이스팅 작업](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/%EC%83%81%ED%83%9C-%ED%98%B8%EC%9D%B4%EC%8A%A4%ED%8C%85)
+  - [Preview는 어디까지?](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/Preview%EB%8A%94-%EC%96%B4%EB%94%94%EA%B9%8C%EC%A7%80%3F)
 </details>
