@@ -34,7 +34,7 @@
 
 ## 🔨 리팩토링
  - [리팩토링 작업 모음](https://trite-ice-00b.notion.site/efb4509a762942e3901a803d35414c85?pvs=4)
- - [Preview는 어디까지?] (https://github.com/boostcampwm-2024/and02_weQuiz/wiki/Preview%EB%8A%94-%EC%96%B4%EB%94%94%EA%B9%8C%EC%A7%80%3F)
+ - [Preview는 어디까지?](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/Preview%EB%8A%94-%EC%96%B4%EB%94%94%EA%B9%8C%EC%A7%80%3F)
 
 
 ## 📄 문서화
