@@ -117,4 +117,5 @@
 
   - [상태 호이스팅 작업](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/%EC%83%81%ED%83%9C-%ED%98%B8%EC%9D%B4%EC%8A%A4%ED%8C%85)
   - [Preview는 어디까지?](https://github.com/boostcampwm-2024/and02_weQuiz/wiki/Preview%EB%8A%94-%EC%96%B4%EB%94%94%EA%B9%8C%EC%A7%80%3F)
+  - [Jetpack Compose Stability](https://jay20033.tistory.com/44)
 </details>
