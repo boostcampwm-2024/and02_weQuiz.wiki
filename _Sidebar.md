@@ -37,6 +37,7 @@
 ## 🔨 리팩토링
 - [state를 어디로 hoisting 해야 할까?](https://915dbfl.github.io/compose/state-hoisting/)
 - [preview 최대한으로 활용하기](https://trite-ice-00b.notion.site/Preview-ddaab3ac645c4a24902a593b0617718a?pvs=4)
+- [compose ui test 적용하기](https://www.notion.so/compose-ui-test-19d5bfe2c24f80129567eff85b34d880?pvs=4)
 
 
 ## 📄 문서화
